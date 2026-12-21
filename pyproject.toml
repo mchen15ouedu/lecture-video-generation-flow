@@ -1,0 +1,28 @@
+[project]
+name = "lecture-video"
+version = "0.1.0"
+description = "Turn lecture material into a narrated, animated lecture video and Shorts (AI voice + Manim)."
+requires-python = ">=3.11"
+dependencies = [
+    "manim>=0.19",
+    "kokoro>=0.9.4",
+    "misaki[en]>=0.9.4",
+    "soundfile",
+    "pyyaml",
+    "pymupdf",
+    "numpy",
+    "pillow",
+    "truststore",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+lecture-video = "lecture_video.cli:main"
+
+[tool.setuptools]
+packages = ["lecture_video", "lecture_video.kit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

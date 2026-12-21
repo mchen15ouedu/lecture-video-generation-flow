@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# finished videos and release files
+out/
+# Lecture content is derived from someone else's Material: kept local unless the creator decides otherwise
+content/lectures/*/
+!content/lectures/README.md
+# Manim scratch
+media/
